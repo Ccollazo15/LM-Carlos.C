@@ -1,0 +1,35 @@
+/* Tipo de letra de todo el documento */
+body {
+  font-family: Verdana, sans-serif;
+}
+
+/* Título de cada página */
+h1 {
+  color: blue;
+  font-size: 20px;
+  text-align: center;
+}
+
+/* Texto de los elementos de lista */
+li {
+  font-size: 15px;
+}
+
+/* Estados de los enlaces (orden importante: LVHA) */
+a:link {
+  color: #C00;
+}
+
+a:visited {
+  color: green;
+}
+
+a:hover {
+  background-color: #C00;
+  color: #FFF;
+  text-decoration: none;
+}
+
+a:active {
+  color: blue;
+}
