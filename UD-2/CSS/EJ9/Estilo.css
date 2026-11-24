@@ -1,0 +1,38 @@
+/* css/estilo.css */
+
+/* 1. Formulario */
+form {
+    width: 800px;
+    background-color: SlateGray;
+    border: 2px solid LightSteelBlue;
+    font-size: 12px;
+    font-family: "Comic Sans MS", cursive;
+}
+
+/* 2. Primera letra de cada legend */
+legend::first-letter {
+    color: rgb(249, 106, 27);
+    font-size: 20px;
+}
+
+/* 3. Input con foco */
+input:focus {
+    background-color: lightgreen;
+}
+
+/* 4. Textarea con foco y ratón encima */
+textarea:focus:hover {
+    background-color: lightblue;
+}
+
+/* 5. Radio deshabilitado */
+input[type="radio"]:disabled {
+    background-color: #ddd;
+}
+
+/* 6. Botón Entrar al pulsarlo */
+input[type="submit"]:active,
+button:active {
+    background-color: green;
+    color: white;
+}
