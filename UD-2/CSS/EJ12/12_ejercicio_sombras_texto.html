@@ -1,65 +1,77 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-    <head>
-        <meta charset="UTF-8">
-        <title>Sombras textos CSS</title>
-        <style>
-			p { 
-				font-size: 2em; 
-				margin: 1em; 
-				padding: 0 5px; 
-				}
-			h1{
-				font-family: fira;
-				font-size: 36px;
-				margin-left: 2em;
-				margin-bottom: 1em; 
-				color: blue;
-			}
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sombras textos CSS</title>
+    <style>
+      p {
+        font-size: 2em;
+        margin: 1em;
+        padding: 0 5px;
+      }
+      h1 {
+        font-family: fira;
+        font-size: 36px;
+        margin-left: 2em;
+        margin-bottom: 1em;
+        color: blue;
+      }
 
-			@font-face {
-				font-family: fira;
-				src: url("FiraSansOT-Light.otf") format("opentype");
-			}
+      @font-face {
+        font-family: fira;
+        src: url("FiraSansOT-Light.otf") format("opentype");
+      }
 
-			.sombra1 {
-				color: green;
-				text-shadow: 3px 3px 2px gray;
-			}
-			.sombra2 {
-				color: black;
-				text-shadow: 0 0 10px red, 3px 3px 4px #555;
-			}
-			.sombra3 {
-				color: black;
-				text-shadow: 0 -4px 3px red, 0 4px 3px blue;
-			}
-			.sombra4 {
-				color: white;
-				text-shadow: -1px -1px 0 black, 1px -1px 0 black,
-				             -1px 1px 0 black, 1px 1px 0 black;
-			}
-			.sombra5 {
-				color: black;
-				text-shadow: 2px 2px 3px #444, 4px 4px 5px #888;
-			}
-			.sombra6 {
-				color: #eee;
-				text-shadow: -1px -1px 0 black, 1px -1px 0 black,
-				             -1px 1px 0 black, 1px 1px 0 black,
-				             4px 4px 4px gray;
-			}
-        </style>
-    </head>
-    <body>
-		<main>
-			<h1>Diferentes tipos de sombras</h1>
-			<p class="sombra1">Las sombras de texto fueron definidas en 1997</p>
-			<p class="sombra2">Las sombras de texto fueron definidas en 1997</p>
-			<p class="sombra3">Las sombras de texto fueron definidas en 1997</p>
-			<p class="sombra4">Las sombras de texto fueron definidas en 1997</p>
-			<p class="sombra5">Las sombras de texto fueron definidas en 1997</p>
-			<p class="sombra6">Las sombras de texto fueron definidas en 1997</p>		
-		</main>
-    </body>
+      .sombra1 {
+        color: green;
+        text-shadow: 3px 3px 2px gray;
+      }
+      .sombra2 {
+        color: black;
+        text-shadow:
+          0 0 10px red,
+          3px 3px 4px #555;
+      }
+      .sombra3 {
+        color: black;
+        text-shadow:
+          0 -4px 3px red,
+          0 4px 3px blue;
+      }
+      .sombra4 {
+        color: white;
+        text-shadow:
+          -1px -1px 0 black,
+          1px -1px 0 black,
+          -1px 1px 0 black,
+          1px 1px 0 black;
+      }
+      .sombra5 {
+        color: black;
+        text-shadow:
+          2px 2px 3px #444,
+          4px 4px 5px #888;
+      }
+      .sombra6 {
+        color: #eee;
+        text-shadow:
+          -1px -1px 0 black,
+          1px -1px 0 black,
+          -1px 1px 0 black,
+          1px 1px 0 black,
+          4px 4px 4px gray;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Diferentes tipos de sombras</h1>
+      <p class="sombra1">Las sombras de texto fueron definidas en 1997</p>
+      <p class="sombra2">Las sombras de texto fueron definidas en 1997</p>
+      <p class="sombra3">Las sombras de texto fueron definidas en 1997</p>
+      <p class="sombra4">Las sombras de texto fueron definidas en 1997</p>
+      <p class="sombra5">Las sombras de texto fueron definidas en 1997</p>
+      <p class="sombra6">Las sombras de texto fueron definidas en 1997</p>
+    </main>
+  </body>
 </html>
