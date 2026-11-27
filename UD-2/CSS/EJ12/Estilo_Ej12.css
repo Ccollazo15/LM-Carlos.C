@@ -1,0 +1,48 @@
+/* no borrar */
+p { 
+	font-size: 2em; 
+	margin: 1em; 
+	padding: 0 5px; 
+}
+h1{
+	font-family: fira;
+	font-size: 36px;
+	margin-left: 2em;
+	margin-bottom: 1em; 
+	color: blue;
+}
+
+/* Fuente del encabezado (el .otf esta en la carpeta del html, un nivel por encima de css/) */
+@font-face {
+	font-family: fira;
+	src: url("../FiraSansOT-Light.otf") format("opentype");
+}
+
+/* Sombras */
+.sombra1 {
+	color: green;
+	text-shadow: 3px 3px 2px gray;
+}
+.sombra2 {
+	color: black;
+	text-shadow: 0 0 10px red, 3px 3px 4px #555;
+}
+.sombra3 {
+	color: black;
+	text-shadow: 0 -4px 3px red, 0 4px 3px blue;
+}
+.sombra4 {
+	color: white;
+	text-shadow: -1px -1px 0 black, 1px -1px 0 black,
+	             -1px 1px 0 black, 1px 1px 0 black;
+}
+.sombra5 {
+	color: black;
+	text-shadow: 2px 2px 3px #444, 4px 4px 5px #888;
+}
+.sombra6 {
+	color: #eee;
+	text-shadow: -1px -1px 0 black, 1px -1px 0 black,
+	             -1px 1px 0 black, 1px 1px 0 black,
+	             4px 4px 4px gray;
+}
